@@ -2,13 +2,22 @@
 
 ### Alex
 * Learning goals
+  * Continue exploration of Node/Express
+  * Continue exploration of testing in Jest
+    * Better, faster, stronger
+  * Become more comfortable with asynchronous operations
+  * Implement a solution with GraphQL
+  * Hooks
 * Creating stories
   * Project board
 
 ### Billy
-* Spike together
+* Spike stories together
+  * Get on the same page
+  * Create a foundation
 * Divide and conquer
-* Coming back together AKA Git flow
+* Coming back together
+  * Code review
 
 ## Demo
 
@@ -21,13 +30,32 @@
 ## Highlights
 
 ### Alex
-* GraphQL - folder structure, schema/resolvers
-* Jest - initial setup and teardown helpers, concurrency
-* Production environments
+* GraphQL
+  * Initial setup
+  * Schema
+  * Resolvers
+* Jest
+  * Global setup and teardown helpers
+    * Create/destroy DB before/after test suite runs
+    * Cleanup database before each test
+  * Limiting concurrency
+  * Run test suite
 
 ### Billy
 * Jake task/POJOs
-* Conquering hooks - beforeSave
+  * recipeSerializer
+* Testing in main application
+  * Run test suite
+* Conquering hooks
+  * beforeSave as opposed to beforeCreate
 * AWS
+
+## Documentation
+
+### Alex
+* Inclusion of learning goals
+* Bolding of error messages
+
+### Billy
 
 ## Wrap/Questions
