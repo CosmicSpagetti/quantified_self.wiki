@@ -44,8 +44,10 @@
 ### Billy
 * Jake task/POJOs
   * recipeSerializer
-* Testing in main application
-  * Run test suite
+* Sequelize
+  * belongsToMany
+* Database setup
+  * config.js
 * Conquering hooks
   * beforeSave as opposed to beforeCreate
 * AWS
